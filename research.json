@@ -39,7 +39,8 @@
       "venue_url": "https://icml.cc/",
       "figure_note": "Model architecture from the current ChronoGeom working manuscript. Coordinate alignment, reader transfer, and consensus shape distillation preserve the temporal interface; inference uses no LLM.",
       "publication_type": "conference",
-      "submission_status": "Not submitted; preparing for ICML 2027"
+      "submission_status": "Not submitted; preparing for ICML 2027",
+      "repo_archived": false
     },
     {
       "id": "scf",
@@ -61,7 +62,8 @@
       "venue_url": "https://icde2027.github.io/",
       "publication_type": "conference",
       "conference_date": "2027-05-17",
-      "conference_date_source": "https://icde2027.github.io/"
+      "conference_date_source": "https://icde2027.github.io/",
+      "repo_archived": false
     },
     {
       "id": "event-time",
@@ -84,7 +86,8 @@
       "publication_type": "conference",
       "conference_date": "2027-05-12",
       "conference_date_source": "https://www2027.thewebconf.org/",
-      "submission_status": "Submitted; under review"
+      "submission_status": "Submitted; under review",
+      "repo_archived": false
     },
     {
       "id": "lhc-net",
@@ -109,7 +112,8 @@
       "code_url": "https://anonymous.4open.science/r/LHC-Net-8B41",
       "publication_type": "conference",
       "conference_date": "2027-04-26",
-      "conference_date_source": "https://iclr.cc/Conferences/2027/Dates"
+      "conference_date_source": "https://iclr.cc/Conferences/2027/Dates",
+      "repo_archived": false
     },
     {
       "id": "mechcast",
@@ -133,7 +137,7 @@
       "impact_factor": 17.4,
       "impact_factor_year": 2025,
       "impact_factor_source": "https://ooir.org/j.php?issn=1566-2535",
-      "repo_archived": true,
+      "repo_archived": false,
       "figure_note": "Architecture from the submitted MechCast Information Fusion manuscript, Figure 2."
     },
     {
@@ -160,7 +164,8 @@
       "publication_type": "journal",
       "impact_factor": 11.5,
       "impact_factor_year": 2025,
-      "impact_factor_source": "https://ooir.org/j.php?j=1474-0346"
+      "impact_factor_source": "https://ooir.org/j.php?j=1474-0346",
+      "repo_archived": true
     },
     {
       "id": "gate",
@@ -183,7 +188,8 @@
       "publication_type": "journal",
       "impact_factor": 9.8,
       "impact_factor_year": 2025,
-      "impact_factor_source": "https://iten.ieee-ies.org/featured-news/2026/ieee-ies-publications-achieve-strong-2025-journal-impact-factors/"
+      "impact_factor_source": "https://iten.ieee-ies.org/featured-news/2026/ieee-ies-publications-achieve-strong-2025-journal-impact-factors/",
+      "repo_archived": false
     },
     {
       "id": "ttw",
@@ -212,7 +218,8 @@
       "volume": "183",
       "issue": "Part A",
       "article_number": "114947",
-      "manuscript": "papers/ttw.pdf"
+      "manuscript": "papers/ttw.pdf",
+      "repo_archived": true
     },
     {
       "id": "bpsn",
@@ -237,7 +244,8 @@
       "publication_type": "journal",
       "impact_factor": 7.8,
       "impact_factor_year": 2025,
-      "impact_factor_source": "https://www.ooir.org/j.php?issn=1568-4946"
+      "impact_factor_source": "https://www.ooir.org/j.php?issn=1568-4946",
+      "repo_archived": true
     }
   ],
   "redirects": {

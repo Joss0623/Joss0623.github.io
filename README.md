@@ -6,7 +6,7 @@ This is the single maintained personal-homepage repository for **Simengxu Qiao (
 
 [Research and publications](https://joss0623.github.io/#publications) · [ORCID](https://orcid.org/0009-0007-3082-9708)
 
-MechCast is the canonical public code archive for the former GreyFerm-LLM / VarBridge work. TTW follows its published Pattern Recognition article; EventTimeAlignment is submitted to WWW 2027 and under review.
+MechCast is the canonical public project repository for the former GreyFerm-LLM / VarBridge work. TTW follows its published Pattern Recognition article; EventTimeAlignment is submitted to WWW 2027 and under review.
 
 ## Maintain content
 
@@ -31,3 +31,7 @@ The generated `index.html` and `projects/*/index.html` are committed for buildle
 ## Attribution
 
 Original layout and implementation by Simengxu Qiao's research portfolio maintenance. The owner provided https://livioni.github.io/, https://dai818.github.io/, and https://lifuguan.github.io/ as academic-homepage references; their source code and text were not copied. Paper figures and manuscripts retain their authors' rights.
+
+## Repository archive policy
+
+Only published or accepted paper repositories are marked as GitHub archives. Under-review and in-progress projects remain active. Duplicate development repositories are merged into the canonical project history before removal; their sources remain accessible through named legacy branches.
