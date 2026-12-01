@@ -23,24 +23,23 @@
       "id": "chronogeom",
       "name": "ChronoGeom",
       "repo": "ChronoGeom",
-      "title": "ChronoGeom: Distilling Task-Conditioned Temporal Priors into Minimal Forecasters",
-      "venue": "KDD 2027 · Under review",
+      "title": "ChronoGeom: Distilling Temporal Transformation Laws from Language Models into Minimal Forecasters",
+      "venue": "In preparation · Target: ICML 2027",
       "year": "2026",
       "category": "Temporal",
-      "status": "Under review",
-      "summary": "Study the transfer of task-conditioned temporal priors from language models into compact forecasting receivers, separating temporal assignment from receiver learning.",
+      "status": "In progress",
+      "summary": "Distill task-conditioned calendar maps together with their numerical readers into compact forecasters, using consensus shape targets and horizon centering to preserve the numerical base’s forecast level without LLM calls at inference.",
       "tags": [
-        "Temporal priors",
-        "Knowledge transfer",
-        "Lightweight forecasting"
+        "Temporal transformation laws",
+        "Map–reader distillation",
+        "Consensus shape transfer"
       ],
       "paper": "papers/chronogeom.pdf",
       "hasCode": true,
-      "venue_url": "https://kdd2027.kdd.org/",
-      "figure_note": "Redrawn model overview. The numerical base and shared reader remain frozen; only the 48 temporal input coefficients are adapted.",
+      "venue_url": "https://icml.cc/",
+      "figure_note": "Model architecture from the current ChronoGeom working manuscript. Coordinate alignment, reader transfer, and consensus shape distillation preserve the temporal interface; inference uses no LLM.",
       "publication_type": "conference",
-      "conference_date": "2027-08-01",
-      "conference_date_source": "https://kdd2027.kdd.org/"
+      "submission_status": "Not submitted; preparing for ICML 2027"
     },
     {
       "id": "scf",
