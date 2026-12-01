@@ -2,6 +2,12 @@
 
 Live site: https://joss0623.github.io/
 
+This is the single maintained personal-homepage repository for **Simengxu Qiao (乔斯梦旭)**, a doctoral student in Control Science and Engineering at Zhejiang University. It consolidates the former separate profile README.
+
+[Research and publications](https://joss0623.github.io/#publications) · [ORCID](https://orcid.org/0009-0007-3082-9708)
+
+MechCast is the canonical public code archive for the former GreyFerm-LLM / VarBridge work. TTW follows its published Pattern Recognition article; EventTimeAlignment is submitted to WWW 2027 and under review.
+
 ## Maintain content
 
 Edit `research.json` to update the biography, paper titles, venue/status, summaries, repository links, and display order. One paper maps to one project page and one GitHub repository. CAC is intentionally omitted. SCF uses the ICDE 2027 manuscript version.

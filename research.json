@@ -84,7 +84,8 @@
       "venue_url": "https://www2027.thewebconf.org/",
       "publication_type": "conference",
       "conference_date": "2027-05-12",
-      "conference_date_source": "https://www2027.thewebconf.org/"
+      "conference_date_source": "https://www2027.thewebconf.org/",
+      "submission_status": "Submitted; under review"
     },
     {
       "id": "lhc-net",
@@ -112,27 +113,29 @@
       "conference_date_source": "https://iclr.cc/Conferences/2027/Dates"
     },
     {
-      "id": "varbridge",
-      "name": "VarBridge",
-      "repo": "VarBridge",
-      "title": "VarBridge: Bridging Process Dynamics and Variable-Specific Mechanistic Semantics for Bioprocess Forecasting",
+      "id": "mechcast",
+      "name": "MechCast",
+      "repo": "MechCast",
+      "title": "MechCast: LLM-Elicited Mechanistic Semantic Fusion for Multivariate Bioprocess Forecasting",
       "venue": "Information Fusion · Under review",
       "year": "2026",
       "category": "Multimodal",
       "status": "Under review",
-      "summary": "Bind each process variable to its mechanistic description and combine this semantics with historical state, variable identity, and forecast step through hierarchical expert fusion.",
+      "summary": "Elicit variable-specific mechanistic descriptions with LLMs offline, cache frozen semantic representations, and combine them with evolving numerical states through conditional expert fusion.",
       "tags": [
-        "Variable-specific semantics",
-        "Hierarchical fusion",
-        "Bioprocess forecasting"
+        "LLM-elicited mechanistic semantics",
+        "Variable-specific knowledge",
+        "Conditional expert fusion"
       ],
-      "paper": "papers/varbridge.pdf",
+      "paper": "papers/mechcast.pdf",
       "hasCode": true,
       "venue_url": "https://www.sciencedirect.com/journal/information-fusion",
       "publication_type": "journal",
       "impact_factor": 17.4,
       "impact_factor_year": 2025,
-      "impact_factor_source": "https://ooir.org/j.php?issn=1566-2535"
+      "impact_factor_source": "https://ooir.org/j.php?issn=1566-2535",
+      "repo_archived": true,
+      "figure_note": "Architecture from the submitted MechCast Information Fusion manuscript, Figure 2."
     },
     {
       "id": "lmt-net",
@@ -188,8 +191,8 @@
       "name": "TTW",
       "repo": "TTW",
       "title": "Explicit Timestamp Modeling for Long-term Time Series Forecasting via Pattern and Residual Fusion",
-      "venue": "Pattern Recognition · 2026",
-      "year": "2026",
+      "venue": "Pattern Recognition · 2027",
+      "year": "2027",
       "category": "Temporal",
       "status": "Published",
       "summary": "Explicitly use timestamps to represent recurring temporal patterns, separate them from residual dynamics, and combine their forecasts.",
@@ -198,7 +201,7 @@
         "Pattern–residual fusion",
         "Long-term forecasting"
       ],
-      "paper": "papers/ttw.pdf",
+      "paper": "https://doi.org/10.1016/j.patcog.2026.114947",
       "hasCode": true,
       "venue_url": "https://www.sciencedirect.com/journal/pattern-recognition",
       "doi": "https://doi.org/10.1016/j.patcog.2026.114947",
@@ -206,7 +209,11 @@
       "publication_type": "journal",
       "impact_factor": 9.1,
       "impact_factor_year": 2025,
-      "impact_factor_source": "https://ooir.org/j.php?j=0031-3203"
+      "impact_factor_source": "https://ooir.org/j.php?j=0031-3203",
+      "volume": "183",
+      "issue": "Part A",
+      "article_number": "114947",
+      "manuscript": "papers/ttw.pdf"
     },
     {
       "id": "bpsn",
@@ -233,5 +240,9 @@
       "impact_factor_year": 2025,
       "impact_factor_source": "https://www.ooir.org/j.php?issn=1568-4946"
     }
-  ]
+  ],
+  "redirects": {
+    "varbridge": "mechcast",
+    "greyferm": "mechcast"
+  }
 }
