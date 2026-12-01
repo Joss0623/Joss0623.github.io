@@ -6,8 +6,8 @@
     "department": "Control Science and Engineering",
     "email": "qsmxzju@163.com",
     "github": "https://github.com/Joss0623",
-    "intro": "I am a doctoral student in Control Science and Engineering at Zhejiang University. My research studies structured temporal representations, multivariate dynamics, and knowledge-guided forecasting, with applications in industrial and biopharmaceutical processes.",
-    "interests": "I am interested in how temporal structure, operating state, and language-based knowledge can inform prediction. My work spans timestamp-aware modeling, conditional expert routing, and selective numerical–text fusion.",
+    "intro": "I am a doctoral student in Control Science and Engineering at Zhejiang University. My research focuses on large language models, retrieval augmentation, and structured representation learning, with applications in medical search and industrial knowledge systems.",
+    "interests": "I am interested in LLM post-training, agent learning, and feedback-driven model improvement. My work connects domain adaptation, conditional expert routing, cross-modal alignment, and knowledge distillation.",
     "links": {
       "university": "https://www.zju.edu.cn/english/",
       "department": "http://www.cse.zju.edu.cn/",
@@ -28,7 +28,7 @@
       "year": "2026",
       "category": "Temporal",
       "status": "In progress",
-      "summary": "Distill task-conditioned calendar maps together with their numerical readers into compact forecasters, using consensus shape targets and horizon centering to preserve the numerical base’s forecast level without LLM calls at inference.",
+      "summary": "Transfer language-derived calendar maps together with their numerical readers into compact models, using coordinate alignment, consensus shape distillation, and horizon centering to preserve the paired interface without inference-time LLM calls.",
       "tags": [
         "Temporal transformation laws",
         "Map–reader distillation",
@@ -51,11 +51,11 @@
       "year": "2026",
       "category": "Multimodal",
       "status": "Under review",
-      "summary": "Represent heterogeneous information as Numerical, Prior, Report, and Search forecasts, then compose them with availability-aware, sample–horizon factorized routing.",
+      "summary": "Compose numerical, historical-prior, report, and search outputs through availability-aware, sample–horizon factorized routing.",
       "tags": [
         "Source composition",
         "Expert routing",
-        "Multimodal forecasting"
+        "Multimodal fusion"
       ],
       "paper": "papers/scf.pdf",
       "hasCode": true,
@@ -74,7 +74,7 @@
       "year": "2026",
       "category": "Temporal",
       "status": "Under review",
-      "summary": "Connect public event dates to individual forecast days through event-relative representations and history-conditioned corrections of frozen numerical forecasts.",
+      "summary": "Align public event dates with target time windows through event-relative representations and history-conditioned residual correction of a frozen numerical backbone.",
       "tags": [
         "Temporal reasoning",
         "Event-time alignment",
@@ -98,7 +98,7 @@
       "year": "2027",
       "category": "Multimodal",
       "status": "Under review",
-      "summary": "Initialize learnable hypergraph structure with LLM-derived mechanistic priors, refine it from observations, and retrieve relevant channel representations through future temporal queries for biochemical forecasting.",
+      "summary": "Initialize learnable hypergraph structure with LLM-derived mechanistic priors, refine it from observations, and retrieve relevant channel representations through temporal queries.",
       "tags": [
         "LLM structural priors",
         "Hypergraph interactions",
@@ -149,11 +149,11 @@
       "year": "2026",
       "category": "Multimodal",
       "status": "Published",
-      "summary": "Use a language model to construct mechanistic relations and guide spatial attention for biochemical process forecasting.",
+      "summary": "Use a language model to construct mechanistic relations and guide spatial attention over biochemical process variables.",
       "tags": [
         "Mechanistic relations",
         "Router spatial attention",
-        "LLM-guided forecasting"
+        "LLM-guided representations"
       ],
       "paper": "https://doi.org/10.1016/j.aei.2026.105001",
       "hasCode": false,
@@ -176,7 +176,7 @@
       "year": "2026",
       "category": "Temporal",
       "status": "Under review",
-      "summary": "Use history- and forecast-oriented temporal queries to retrieve cross-variable context, and regulate its contribution through content relevance and current-state compatibility.",
+      "summary": "Use history- and target-oriented temporal queries to retrieve cross-variable context, and regulate its contribution through content relevance and current-state compatibility.",
       "tags": [
         "Temporal queries",
         "State-aware gating",
@@ -200,11 +200,11 @@
       "year": "2027",
       "category": "Temporal",
       "status": "Published",
-      "summary": "Explicitly use timestamps to represent recurring temporal patterns, separate them from residual dynamics, and combine their forecasts.",
+      "summary": "Use explicit timestamps to separate recurring temporal patterns from residual dynamics, then fuse the two components.",
       "tags": [
         "Timestamp modeling",
         "Pattern–residual fusion",
-        "Long-term forecasting"
+        "Long-range sequence modeling"
       ],
       "paper": "https://doi.org/10.1016/j.patcog.2026.114947",
       "hasCode": true,
@@ -230,7 +230,7 @@
       "year": "2025",
       "category": "Temporal",
       "status": "Published",
-      "summary": "Combine structured signal decomposition, forecasting, and global-attention reconstruction for soft sensing in biopharmaceutical processes.",
+      "summary": "Combine structured signal decomposition, sequence modeling, and global-attention reconstruction for soft sensing in biopharmaceutical processes.",
       "tags": [
         "Signal decomposition",
         "Global attention",
