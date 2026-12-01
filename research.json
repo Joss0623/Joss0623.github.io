@@ -120,10 +120,10 @@
       "name": "MechCast",
       "repo": "MechCast",
       "title": "MechCast: LLM-Elicited Mechanistic Semantic Fusion for Multivariate Bioprocess Forecasting",
-      "venue": "Information Fusion · Under review",
+      "venue": "In preparation · Target: KDD AI for Sciences Track",
       "year": "2026",
       "category": "Multimodal",
-      "status": "Under review",
+      "status": "In progress",
       "summary": "Elicit variable-specific mechanistic descriptions with LLMs offline, cache frozen semantic representations, and combine them with evolving numerical states through conditional expert fusion.",
       "tags": [
         "LLM-elicited mechanistic semantics",
@@ -132,13 +132,11 @@
       ],
       "paper": "papers/mechcast.pdf",
       "hasCode": true,
-      "venue_url": "https://www.sciencedirect.com/journal/information-fusion",
-      "publication_type": "journal",
-      "impact_factor": 17.4,
-      "impact_factor_year": 2025,
-      "impact_factor_source": "https://ooir.org/j.php?issn=1566-2535",
+      "venue_url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
+      "publication_type": "conference",
       "repo_archived": false,
-      "figure_note": "Architecture from the submitted MechCast Information Fusion manuscript, Figure 2."
+      "figure_note": "Architecture from the current MechCast working manuscript, Figure 2.",
+      "submission_status": "Not submitted; preparing for KDD AI for Sciences Track"
     },
     {
       "id": "lmt-net",

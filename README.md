@@ -10,7 +10,7 @@ MechCast is the canonical public project repository for the former GreyFerm-LLM 
 
 ## Maintain content
 
-Edit `research.json` to update the biography, paper titles, venue/status, summaries, repository links, and display order. One paper maps to one project page and one GitHub repository. CAC is intentionally omitted. SCF uses the ICDE 2027 manuscript version.
+Edit `research.json` to update the biography, paper titles, venue/status, summaries, repository links, and display order. One paper maps to one project page and one GitHub repository. CAC is intentionally omitted. SCF uses the ICDE 2027 manuscript version. MechCast is in progress, targeting the KDD AI for Sciences Track, and has not been submitted.
 
 ```bash
 python3 build.py
